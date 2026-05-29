@@ -1,0 +1,31 @@
+{
+    "name": "Ivan Tower - F1-U90",
+    "description": "An exclusive architectural unit located on the 1st Floor of Ivan Tower, fully integrated into the technology and innovation sector of the Genesis Island ecosystem. Designed for next-generation decentralized utilities.",
+    "image": "ipfs://bafybeifmnsraa7sc5deh65j34kfoox2isnr4mgiobtgz5wgmz7azv426gy",
+    "attributes": [
+        {
+            "trait_type": "Sector",
+            "value": "Technology"
+        },
+        {
+            "trait_type": "Unit Type",
+            "value": "Standard"
+        },
+        {
+            "trait_type": "Floor",
+            "value": 1
+        },
+        {
+            "trait_type": "Unit",
+            "value": 90
+        },
+        {
+            "trait_type": "Length",
+            "value": 20
+        },
+        {
+            "trait_type": "Width",
+            "value": 30
+        }
+    ]
+}

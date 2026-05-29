@@ -1,0 +1,31 @@
+{
+    "name": "Ivan Tower - F2-U61",
+    "description": "A premium architectural space located on the 2nd Floor of Ivan Tower, serving as the cultural heart of the Genesis Island ecosystem. This unit is custom-tailored for digital galleries, immersive virtual experiences, and Web3 creators to showcase next-generation digital art and entertainment.",
+    "image": "ipfs://bafkreibkkpkqoekcy32o3wrw2hnb3zmyaydb2lul45dgmylmjph23brwei",
+    "attributes": [
+        {
+            "trait_type": "Sector",
+            "value": "Digital Art & Entertainment"
+        },
+        {
+            "trait_type": "Unit Type",
+            "value": "Standard"
+        },
+        {
+            "trait_type": "Floor",
+            "value": 2
+        },
+        {
+            "trait_type": "Unit",
+            "value": 61
+        },
+        {
+            "trait_type": "Length",
+            "value": 25
+        },
+        {
+            "trait_type": "Width",
+            "value": 35
+        }
+    ]
+}

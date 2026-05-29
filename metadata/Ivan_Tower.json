@@ -1,0 +1,10 @@
+{
+  "name": "Ivan Tower",
+  "description": "Ivan Tower is the flagship dynamic mega-structure located within the Genesis Island ecosystem. Featuring high-end architectural units and exclusive penthouses, the tower is fully extendable and integrated into the district's smart contract infrastructure.",
+  "image": "ipfs://bafybeib3xcxr25tjfjvvhbzu6i7rkvz35csa3iet6assvusm5rsxixuvli",
+  "collaborators": [
+    "0xa103CCB53B200B705485A36F43E6526cAF2df0f5"
+  ],
+  "seller_fee_basis_points": 500,
+  "fee_recipient": "0xa103CCB53B200B705485A36F43E6526cAF2df0f5"
+}

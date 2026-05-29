@@ -1,0 +1,31 @@
+{
+    "name": "Ivan Tower - F3-U79",
+    "description": "A state-of-the-art corporate environment situated on the 3rd Floor of Ivan Tower, operating as the core economic engine of the Genesis Island ecosystem. This space is optimized for decentralized trading floors, institutional vaults, and premier digital banking headquarters within the DeFi sector.",
+    "image": "ipfs://bafkreieccmalnnf5t5brgea2stobxld4lia5rftsp5axwcz5smlzygzwxa",
+    "attributes": [
+        {
+            "trait_type": "Sector",
+            "value": "DeFi & Finance Hub"
+        },
+        {
+            "trait_type": "Unit Type",
+            "value": "Standard"
+        },
+        {
+            "trait_type": "Floor",
+            "value": 3
+        },
+        {
+            "trait_type": "Unit",
+            "value": 79
+        },
+        {
+            "trait_type": "Length",
+            "value": 30
+        },
+        {
+            "trait_type": "Width",
+            "value": 30
+        }
+    ]
+}
