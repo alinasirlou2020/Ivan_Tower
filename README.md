@@ -109,9 +109,9 @@ curl -L https://foundry.paradigm.xyz | bash && foundryup
 ### Clone & Build
 
 ```bash
-git  clone https://github.com/alinasirlou2020/
+git  clone [https://github.com/alinasirlou2020/Ivan_Tower.git](https://github.com/alinasirlou2020/Ivan_Tower.git)
 
-cd  
+cd  Ivan_Tower
 
 forge  install
 
