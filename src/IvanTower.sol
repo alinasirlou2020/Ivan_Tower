@@ -11,10 +11,9 @@ import { ERC2981 } from "openzeppelin-contracts/contracts/token/common/ERC2981.s
  * @notice Manages dynamic eco-sector tower units as rentable NFTs with built-in compliance features.
  */
 contract IvanTower is ERC721A, Ownable, ERC2981 {
-    
     // Struct to store rental user details (ERC4907 standard implementation)
     struct UserInfo {
-        address user;   // Address of the temporary tenant
+        address user; // Address of the temporary tenant
         uint64 expires; // Unix timestamp when the rental period ends
     }
 
@@ -93,7 +92,7 @@ contract IvanTower is ERC721A, Ownable, ERC2981 {
      */
     function tokenURI(uint256 tokenId) public view override returns (string memory) {
         if (!_exists(tokenId)) revert("ERC721Metadata: URI query for nonexistent token");
-        
+
         uint256 floor = tokenId / 1000; // Deduce floor level mathematically
         string memory baseCid = _floorURIs[floor];
         require(bytes(baseCid).length > 0, "IvanTower: Floor URI not set");

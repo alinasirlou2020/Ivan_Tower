@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.20;
 
-import {Script} from "forge-std/Script.sol";
-import {console} from "forge-std/console.sol";
-import {IvanTower} from "../src/IvanTower.sol";
+import { Script } from "forge-std/Script.sol";
+import { console } from "forge-std/console.sol";
+import { IvanTower } from "../src/IvanTower.sol";
 
 /**
  * @title IvanTower Deployment Script
@@ -11,7 +11,6 @@ import {IvanTower} from "../src/IvanTower.sol";
  * @notice Automated Foundry script to deploy and initialize the IvanTower smart contract.
  */
 contract DeployIvanTower is Script {
-    
     /**
      * @notice Execution logic for contract deployment and setup.
      * @return The newly deployed IvanTower contract instance.
